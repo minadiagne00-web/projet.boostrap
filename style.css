@@ -1,0 +1,27 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background: url(assets/téléchargement.jfif);
+    flex-direction: column;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover ;
+}
+h3{
+    text-align: center;
+}
+.contenul{
+    display: flex;
+    justify-content: center;
+}
+.cardlistl{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+img{
+    width: 100%;
+    height: 250px;
+}
